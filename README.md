@@ -23,7 +23,7 @@
 
 ## GitHub Pages Link
 
-> **[https://your-username.github.io/your-repo-name](https://your-username.github.io/your-repo-name)**
+> **[https://arrshansa.github.io/arr-comp484-hw9/](https://arrshansa.github.io/arr-comp484-hw9/)**
 
 _(Replace with your actual GitHub Pages URL after publishing)_
 
